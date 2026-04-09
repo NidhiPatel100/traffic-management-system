@@ -59,6 +59,7 @@ This system can be used by traffic authorities, smart city projects, and urban p
 * Mobile application support
 * Cloud deployment
 
+## Status: Developing
 
 ## Author
 
